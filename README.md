@@ -16,8 +16,8 @@ I'm especially interested in:
 🛠️ **Tech I'm into lately**  
 `Next.js` • `TypeScript` • `Django` • `PostgreSQL` • `Supabase` • `Astro` • `Vercel` • `Home Assistant`
 
-🎸 **Outside of code**  
-I play guitar in a local band, build way too many DIY projects, and tinker with home automation and 3D printing. I live in London, Ontario with my family and our chocolate lab, Ellie.
+🌲 **Personal Interests**
+Outside of my professional work, I’m a guitarist in a local band and an avid maker—from 3D printing to custom IoT projects. Proud resident of London, Ontario.
 
 ---
 
