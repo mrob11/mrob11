@@ -1,24 +1,26 @@
-# Hey, I’m Mike 👋
+# Hey, I'm Mike 👋
 
-I'm a full-stack web developer and technical lead focused on building scalable systems, intuitive user experiences, and developer tooling that makes teams faster and happier.
+I'm a full-stack developer and technical lead who likes building systems that scale and tools that make other developers' lives easier. Most of my time is split between React/Next.js on the front end and TypeScript, Python, and PostgreSQL on the back end.
 
-I work across the stack — from React and Next.js on the front end to TypeScript, Python, and PostgreSQL on the back end. I’ve architected internal platforms, led front-end transformations, and shipped high-concurrency web apps used by tens of thousands of users.
+Over the years I've architected internal platforms, led teams, and shipped apps handling tens of thousands of concurrent users.
 
-I'm especially interested in:
+A few things I geek out on:
 - Clean, modular architecture
 - Developer experience and tooling
 - Content platforms and CMS design
-- Privacy-first home automation
+- Home automation
 - Music tech and creative coding
 
 ---
 
-🛠️ **Tech I'm into lately**  
-`Next.js` • `TypeScript` • `Django` • `PostgreSQL` • `Supabase` • `Astro` • `Vercel` • `Home Assistant`
+**🛠️ What I'm working with lately**
 
-🌲 **Personal Interests**
-Outside of my professional work, I’m a guitarist in a local band and an avid maker—from 3D printing to custom IoT projects. Proud resident of London, Ontario.
+`Next.js` `TypeScript` `PostgreSQL` `Supabase` `Astro` `Vercel` `Home Assistant`
+
+**🌲 When I'm not at the keyboard**
+
+I play guitar in a local band, tinker with 3D printing and random IoT projects, and call London, Ontario home.
 
 ---
 
-📬 You can find me at [heymike.dev](https://heymike.dev)
+📬 Find me at [heymike.dev](https://heymike.dev)
